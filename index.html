@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Reading Tracker - Search</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav>
+        <div class="nav-placeholder"></div>
+        
+        <h1>My Reading Tracker</h1>
+        
+        <button id="readingListBtn" class="nav-button">Go to My Reading List</button>
+    </nav>
+
+    <div class="container">
+        
+        <h2>Book Search</h2>
+        <p>Search for books by title or author to add to your list.</p>
+        
+        <div class="search-box">
+            <input type="text" id="authorName" placeholder="Enter author or book title...">
+            <button id="searchBtn">Search</button>
+        </div>
+
+        <div class="genre-bar">
+            <span>Browse by Genre:</span>
+            <button class="genre-btn" data-genre="fantasy">Fantasy</button>
+            <button class="genre-btn" data-genre="science_fiction">Sci-Fi</button>
+            <button class="genre-btn" data-genre="mystery">Mystery</button>
+            <button class="genre-btn" data-genre="romance">Romance</button>
+            <button class="genre-btn" data-genre="thriller">Thriller</button>
+            <button class="genre-btn" data-genre="horror">Horror</button>
+        </div>
+        
+        <div id="resultsDiv">
+            </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+    <div id="custom-popup-backdrop">
+        <div id="custom-popup-box">
+            <p id="custom-popup-message"></p>
+            <div class="custom-popup-buttons">
+                <button id="custom-popup-cancel-btn">Cancel</button>
+                <button id="custom-popup-ok-btn">OK</button>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>

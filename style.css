@@ -1,0 +1,292 @@
+/* General Body Styling */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    overflow-y:scroll;
+    background-image: url('pictures/background.webp');
+    background-color: #fdf4f4;
+    background-repeat: repeat;
+    background-attachment: fixed;
+    color: #333;
+}
+
+#resultsDiv {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+#myListDiv {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+}
+
+.container {
+    width: 90%;
+    max-width: 900px;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: rgba(255, 255, 255, 0.95); 
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+
+nav {
+    background: linear-gradient(to right, #800000, #a00000);
+    color: white;
+    padding: 15px 5%;
+    display: flex;
+    justify-content: space-between; 
+    align-items: center;
+    position: relative;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+nav h1 {
+    margin: 0;
+    font-size: 24px;
+    flex-grow: 1;
+    text-align: center;
+}
+
+.nav-button {
+    background: linear-gradient(to bottom, #c0392b, #900000);
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    text-decoration: none;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    transition: all 0.2s ease-in-out;
+}
+
+button:hover, .nav-button:hover {
+    background: linear-gradient(to top, #c0392b, #900000);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+/*search*/ 
+
+.search-box {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+#authorName {
+    flex-grow: 1;
+    padding: 10px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    transition: all 0.2s ease;
+}
+
+#authorName:focus {
+    border-color: #800000;
+    outline: none;
+    box-shadow: 0 0 5px rgba(128,0,0,0.5);
+}
+
+/* --- CSS for Book Cover Images --- */
+.book-result img {
+    float: none;
+    display: block;
+    margin: 0 auto 15px auto; 
+    width: 100px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 4px;
+    border: 1px solid #eee;
+}
+
+.list-item img {
+    float: none;
+    display: block;
+    margin: 0 auto 15px auto; 
+    width: 150px;
+    height: 225px;
+    object-fit: cover;
+    border-radius: 4px;
+    border: 1px solid #eee;
+}
+
+.book-result h3, .list-item h3 {
+    margin-top: 0;
+    color: #800000;
+}
+
+.list-item:last-child {
+    border-bottom: none;
+}
+
+.list-item textarea {
+    width: 98%;
+    height: 120px; 
+    padding: 10px;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    margin-top: 10px;
+    resize: none;
+    overflow-y: auto; 
+}
+
+.checkbox-label {
+    font-weight: bold;
+    font-size: 16px;
+}
+
+.delete-btn {
+    background: #dc3545;
+    margin-top: 15px;
+}
+
+.delete-btn:hover {
+    background: #c82333;
+    transform: none;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.summary-buttons {
+    margin-top: 10px;
+    display: flex;
+    gap: 10px;
+}
+
+.save-btn {
+    background: linear-gradient(to bottom, #2ecc71, #27ae60);
+}
+
+.save-btn:hover {
+    background: linear-gradient(to top, #2ecc71, #27ae60);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+.cancel-btn {
+    background: linear-gradient(to bottom, #bdc3c7, #95a5a6);
+}
+
+.cancel-btn:hover {
+    background: linear-gradient(to top, #bdc3c7, #95a5a6);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+/* --- Styling for Details Page --- */
+.details-cover {
+    display: block;
+    margin: 0 auto 20px auto;
+    width: 250px;
+    height: 380px;
+    object-fit: cover;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+}
+
+#details-content h2 {
+    text-align: center;
+    color: #800000;
+}
+
+#details-content h3 {
+    border-bottom: 2px solid #eee;
+    padding-bottom: 5px;
+    margin-top: 25px;
+    color: #a00000;
+}
+
+
+#custom-popup-backdrop {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.6);
+    z-index: 1000;
+    justify-content: center;
+    align-items: center;
+}
+
+#custom-popup-box {
+    background-color: #fff;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+    width: 90%;
+    max-width: 400px;
+    text-align: center;
+}
+
+#custom-popup-box p {
+    font-size: 16px;
+    margin-top: 0;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+.custom-popup-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+#custom-popup-cancel-btn {
+    background: linear-gradient(to bottom, #bdc3c7, #95a5a6);
+    display: none;
+}
+
+#custom-popup-cancel-btn:hover {
+    background: linear-gradient(to top, #bdc3c7, #95a5a6);
+}
+
+.nav-placeholder,
+nav .nav-button {
+    width: 190px;
+    box-sizing: border-box;
+    text-align: center;
+    flex-shrink: 0;
+}
+
+.nav-placeholder {
+    background: none;
+    border: none;
+    visibility: hidden;
+}
+
+.genre-bar {
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.genre-bar span {
+    font-weight: bold;
+    margin-right: 10px;
+    color: #333;
+}
+
+.genre-btn {
+    background-color: #f0f0f0;
+    color: #333;
+    border: 1px solid #ccc;
+    padding: 8px 12px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: all 0.2s ease-in-out;
+}
+
+.genre-btn:hover {
+    background-color: #e0e0e0;
+    border-color: #aaa;
+    transform: translateY(-2px);
+}
